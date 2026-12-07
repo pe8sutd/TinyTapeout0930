@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "XOR Neural Network with 7-Segment Output"      # Project title
-  author:       ""      # Your name
+  author:       "RC"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "2-2-1 ANN solving XOR in fixed point; output shown on the 7-segment display"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
