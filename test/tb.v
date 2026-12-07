@@ -27,8 +27,8 @@ module tb ();
   wire VGND = 1'b0;
 `endif
 
-  // Replace tt_um_example with your module name:
-  tt_um_example user_project (
+  // Top module (keep in sync with top_module in info.yaml):
+  tt_um_pe8sutd_xor_nn user_project (
 
       // Include power ports for the Gate Level test:
 `ifdef GL_TEST
